@@ -8,5 +8,5 @@ Used to scheduled add new tasks for the specified workers according to the confi
 
 ## License
 
-This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.
+This project is licensed under the **Business Source License 1.1 (BSL 1.1)**.
 See the [LICENSE](./LICENSE) file for the full text.
